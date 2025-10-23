@@ -1,7 +1,4 @@
 # This is the control script for the multiple GoPro Cameras.
-# 終わり
-
-# GoPro USB Control
 
 Python script for controlling GoPro cameras via USB connection.
 
